@@ -1,0 +1,6 @@
+site_name: Internal Apps Field Guide
+site_description: How small teams plan and ship simple internal apps that replace spreadsheets and paper forms.
+nav:
+  - Home: index.md
+  - Finding the right first app: first-app.md
+  - Shipping it: shipping.md
